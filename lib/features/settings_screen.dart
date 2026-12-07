@@ -61,7 +61,7 @@ class SettingsScreen extends StatelessWidget {
               applicationVersion: '0.1.0',
               children: const [
                 Text(
-                  'Agenda personal de salud. No diagnostica, no recomienda '
+                  'Asistente personal de salud. No diagnostica, no recomienda '
                   'tratamientos y no sustituye a tu médico. En caso de urgencia, '
                   'llama al 112.',
                 ),

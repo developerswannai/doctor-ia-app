@@ -35,7 +35,7 @@ class _ConsentScreenState extends State<ConsentScreen> {
             Text('Bienvenido a $appName', style: text.headlineSmall),
             const SizedBox(height: 12),
             const Text(
-              '$appName es tu agenda personal de salud: guarda tus citas, '
+              '$appName es tu asistente personal de salud: guarda tus citas, '
               'tratamientos e informes y te recuerda las tomas que te ha '
               'indicado tu médico.',
             ),

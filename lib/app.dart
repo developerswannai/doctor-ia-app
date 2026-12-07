@@ -205,7 +205,7 @@ class SplashView extends StatelessWidget {
                     style: theme.textTheme.headlineMedium?.copyWith(fontWeight: FontWeight.w700),
                   ),
                   const SizedBox(height: 8),
-                  Text('Tu agenda personal de salud', style: TextStyle(color: muted)),
+                  Text('Tu asistente personal de salud', style: TextStyle(color: muted)),
                 ],
               ),
             ),

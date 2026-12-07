@@ -1,6 +1,6 @@
 # Doctor IA — app
 
-Agenda personal de salud para Android e iPhone, hecha con Flutter.
+Asistente personal de salud para Android e iPhone, hecha con Flutter.
 Guarda citas, tratamientos e historial **cifrados y solo en el móvil**. No hay servidor.
 
 > Estado: versión 0.1 (esqueleto). Funciona el alta manual de tratamientos, citas e

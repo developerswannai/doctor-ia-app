@@ -1,6 +1,6 @@
 name: doctor_ia
 description: >-
-  Agenda personal de salud. Transcribe, organiza y recuerda.
+  Asistente personal de salud. Transcribe, organiza y recuerda.
   Todos los datos se guardan cifrados solo en el dispositivo.
 publish_to: none
 version: 0.1.0+1
