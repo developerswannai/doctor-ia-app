@@ -19,9 +19,11 @@ class LockScreen extends StatelessWidget {
             child: Column(
               mainAxisSize: MainAxisSize.min,
               children: [
-                Icon(Icons.lock_outline, size: 64, color: scheme.primary),
+                Image.asset(brandMarkAsset, height: 64, semanticLabel: appName),
                 const SizedBox(height: 16),
                 Text(appName, style: Theme.of(context).textTheme.headlineSmall),
+                const SizedBox(height: 8),
+                Icon(Icons.lock_outline, color: scheme.primary),
                 const SizedBox(height: 8),
                 const Text(
                   'Tus datos de salud están protegidos.',

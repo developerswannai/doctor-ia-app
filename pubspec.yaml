@@ -30,6 +30,9 @@ dev_dependencies:
 flutter:
   uses-material-design: true
 
+  assets:
+    - assets/brand/mark.png
+
   # Tipografía de la app: Atkinson Hyperlegible Next (Google Fonts, licencia OFL).
   # Descarga los archivos .ttf en assets/fonts/ y descomenta este bloque.
   # Después cambia AppFonts.body en lib/core/theme.dart.

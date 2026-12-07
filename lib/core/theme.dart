@@ -3,11 +3,18 @@ import 'package:flutter/material.dart';
 /// Nombre visible de la app. Cambiar aquí si se decide otro nombre.
 const appName = 'Doctor IA';
 
-/// Colores de marca.
-/// TODO(branding): sustituir por los colores exactos del logo de doctoria.es.
+/// Colores de marca, tomados del logo de doctoria.es.
+/// La paleta de la app se genera a partir del azul con contraste accesible
+/// (por eso los botones salen en un azul algo más oscuro que el del logo).
 class BrandColors {
-  static const primary = Color(0xFF06B6D4);
+  static const blue = Color(0xFF3599D7);
+  static const green = Color(0xFF006224);
+  static const lime = Color(0xFF96BA10);
+  static const primary = blue;
 }
+
+/// Símbolo del logo (el check), sin texto.
+const brandMarkAsset = 'assets/brand/mark.png';
 
 /// Tipografía.
 /// Se usa Atkinson Hyperlegible Next en la app (diseñada para máxima

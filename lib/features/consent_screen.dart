@@ -27,8 +27,10 @@ class _ConsentScreenState extends State<ConsentScreen> {
         child: ListView(
           padding: const EdgeInsets.all(24),
           children: [
-            Icon(Icons.health_and_safety_outlined,
-                size: 56, color: Theme.of(context).colorScheme.primary),
+            Align(
+              alignment: Alignment.centerLeft,
+              child: Image.asset(brandMarkAsset, height: 56, semanticLabel: appName),
+            ),
             const SizedBox(height: 16),
             Text('Bienvenido a $appName', style: text.headlineSmall),
             const SizedBox(height: 12),
