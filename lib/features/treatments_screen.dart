@@ -15,7 +15,6 @@ class TreatmentsScreen extends StatelessWidget {
     final inactive = data.treatments.where((t) => !t.isActiveOn(now)).toList();
 
     return Scaffold(
-      appBar: AppBar(title: const Text('Tratamientos')),
       floatingActionButton: FloatingActionButton(
         tooltip: 'Añadir tratamiento',
         onPressed: () => openTreatmentForm(context),

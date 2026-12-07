@@ -15,7 +15,6 @@ class AppointmentsScreen extends StatelessWidget {
     final past = data.appointments.where((a) => a.dateTime.isBefore(now)).toList().reversed.toList();
 
     return Scaffold(
-      appBar: AppBar(title: const Text('Citas')),
       floatingActionButton: FloatingActionButton(
         tooltip: 'Añadir cita',
         onPressed: () => openAppointmentForm(context),

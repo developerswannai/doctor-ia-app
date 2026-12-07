@@ -11,7 +11,6 @@ class HistoryScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final data = AppScope.of(context);
     return Scaffold(
-      appBar: AppBar(title: const Text('Historial')),
       floatingActionButton: FloatingActionButton(
         tooltip: 'Añadir al historial',
         onPressed: () => openHistoryForm(context),

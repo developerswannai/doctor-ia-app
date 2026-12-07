@@ -25,7 +25,6 @@ class SettingsScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final scheme = Theme.of(context).colorScheme;
     return Scaffold(
-      appBar: AppBar(title: const Text('Ajustes')),
       body: ListView(
         children: [
           const SectionTitle('Privacidad'),
