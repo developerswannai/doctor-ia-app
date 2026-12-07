@@ -1,0 +1,43 @@
+name: doctor_ia
+description: >-
+  Agenda personal de salud. Transcribe, organiza y recuerda.
+  Todos los datos se guardan cifrados solo en el dispositivo.
+publish_to: none
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: any
+  path: ^1.9.0
+  # Base de datos SQLite cifrada con SQLCipher.
+  sqflite_sqlcipher: ^3.4.1
+  # Guarda la clave de la base de datos en Keychain (iOS) / Keystore (Android).
+  flutter_secure_storage: ^11.2.0
+  # Bloqueo con huella, Face ID o PIN del móvil.
+  local_auth: ^3.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Tipografía de la app: Atkinson Hyperlegible Next (Google Fonts, licencia OFL).
+  # Descarga los archivos .ttf en assets/fonts/ y descomenta este bloque.
+  # Después cambia AppFonts.body en lib/core/theme.dart.
+  # fonts:
+  #   - family: AtkinsonHyperlegibleNext
+  #     fonts:
+  #       - asset: assets/fonts/AtkinsonHyperlegibleNext-Regular.ttf
+  #       - asset: assets/fonts/AtkinsonHyperlegibleNext-Medium.ttf
+  #         weight: 500
+  #       - asset: assets/fonts/AtkinsonHyperlegibleNext-Bold.ttf
+  #         weight: 700
