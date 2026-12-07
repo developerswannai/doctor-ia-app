@@ -152,9 +152,7 @@ class _AppGateState extends State<AppGate> with WidgetsBindingObserver {
   @override
   Widget build(BuildContext context) {
     return switch (_stage) {
-      _Stage.loading => const Scaffold(
-          body: Center(child: CircularProgressIndicator()),
-        ),
+      _Stage.loading => const SplashView(),
       _Stage.consent => ConsentScreen(onAccepted: _acceptConsent),
       _Stage.locked => LockScreen(onUnlock: _unlockAndOpen),
       _Stage.ready => AppScope(
@@ -181,5 +179,63 @@ class _AppGateState extends State<AppGate> with WidgetsBindingObserver {
           ),
         ),
     };
+  }
+}
+
+/// Pantalla de inicio mientras la app arranca.
+class SplashView extends StatelessWidget {
+  const SplashView({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final muted = theme.colorScheme.onSurfaceVariant;
+    return Scaffold(
+      body: SafeArea(
+        child: Stack(
+          children: [
+            Center(
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  Image.asset(brandMarkAsset, width: 120, semanticLabel: appName),
+                  const SizedBox(height: 22),
+                  Text(
+                    appName,
+                    style: theme.textTheme.headlineMedium?.copyWith(fontWeight: FontWeight.w700),
+                  ),
+                  const SizedBox(height: 8),
+                  Text('Tu agenda personal de salud', style: TextStyle(color: muted)),
+                ],
+              ),
+            ),
+            Align(
+              alignment: Alignment.bottomCenter,
+              child: Padding(
+                padding: const EdgeInsets.only(bottom: 40),
+                child: Column(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    const SizedBox(width: 120, child: LinearProgressIndicator()),
+                    const SizedBox(height: 48),
+                    Row(
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                        Icon(Icons.lock, size: 14, color: muted),
+                        const SizedBox(width: 6),
+                        Text(
+                          'Tus datos, solo en tu móvil',
+                          style: theme.textTheme.bodySmall?.copyWith(color: muted),
+                        ),
+                      ],
+                    ),
+                  ],
+                ),
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
   }
 }
